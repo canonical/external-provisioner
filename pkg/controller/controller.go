@@ -636,7 +636,7 @@ func (p *csiProvisioner) prepareProvision(ctx context.Context, claim *v1.Persist
 			fsTypesFound++
 		}
 		if strings.ToLower(k) == "fstype" {
-			klog.Warningf(deprecationWarning("fstype", prefixedFsTypeKey, ""))
+			klog.Warningf("%s", deprecationWarning("fstype", prefixedFsTypeKey, ""))
 		}
 	}
 	if fsTypesFound > 1 {
